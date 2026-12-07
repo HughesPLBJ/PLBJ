@@ -79,7 +79,7 @@ const PLAYERS = [
   { name: "Rayan Cherki", club: "MCI", goals: 5, out: false },
   { name: "Illiman NDiaye",  club: "MCI", goals: 0, out: false },
   { name: "Bruno Fernandes", club: "MUN", goals: 5, out: false },
-  { name: "Matheus Cunha", club: "MUN", goals: 13 out: false },
+  { name: "Matheus Cunha", club: "MUN", goals: 3, out: false },
   { name: "Youri Tielemans", club: "MUN", goals: 1, out: false },
   { name: "Harry McGuire", club: "MUN", goals: 0, out: false },
   { name: "Malick Thiaw", club: "NEW", goals: 1, out: false },
